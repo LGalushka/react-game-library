@@ -1,0 +1,6 @@
+# Игнорировать HTML и CSS в статистике
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+
+# Игнорировать все .js файлы (конфиги)
+*.js linguist-detectable=false
